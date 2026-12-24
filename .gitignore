@@ -29,8 +29,9 @@ bin/
 ### Mac OS ###
 .DS_Store
 
-### docs ###
-CLAUDE.md
-
 ### git ###
 .gitkeep
+
+### Claude Code ###
+CLAUDE.md
+.claude/
